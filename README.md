@@ -1,6 +1,6 @@
 # Contact Dynamics Testbed
 
-![](video.mp4)
+[](video.mp4)
 
 # Instructions
 ### Franka Robot Arm Hardware Setup
